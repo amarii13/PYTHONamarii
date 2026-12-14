@@ -1,0 +1,1 @@
+print("My favorite hobby is drawing. I enjoy drawing because it keeps me active, improves my skills, and helps me relax. I love learning new techniques and challenging myself to become a better artist.")
